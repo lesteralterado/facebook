@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+</style>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+        <div class="nav-center">
+            <div class="nav-icon active" title="Home">
+                <i class="fas fa-home"></i>
+            </div>
+            <div class="nav-icon" title="Friends">
+                <i class="fas fa-user-friends"></i>
+            </div>
+            <div class="nav-icon" title="Watch">
+                <i class="fas fa-tv"></i>
+            </div>
+            <div class="nav-icon" title="Marketplace">
+                <i class="fas fa-store"></i>
+            </div>
+            <div class="nav-icon" title="Groups">
+                <i class="fas fa-users"></i>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="nav-menu-icon">
+                <i class="fas fa-th"></i>
+            </div>
+            <div class="nav-message-icon">
+                <i class="fas fa-comment-alt"></i>
+            </div>
+            <div class="nav-notification-icon">
+                <i class="fas fa-bell"></i>
+            </div>
+            <div class="user-avatar">
+                <img src="https://i.pravatar.cc/150?img=12" alt="User">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+            <div class="sidebar-menu">
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=12" alt="">
+                    <span>John Doe</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=1" alt="" style="background: #1877f2;">
+                    <i class="fas fa-user-friends"></i>
+                    <span>Friends</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=2" alt="" style="background: #45bd62;">
+                    <i class="fas fa-users"></i>
+                    <span>Groups</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=3" alt="" style="background: #f02849;">
+                    <i class="fas fa-store"></i>
+                    <span>Marketplace</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=4" alt="" style="background: #f7b928;">
+                    <i class="fas fa-clock"></i>
+                    <span>Memories</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=5" alt="" style="background: #1877f2;">
+                    <i class="fas fa-bookmark"></i>
+                    <span>Saved</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=6" alt="" style="background: #65676b;">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Events</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=7" alt="" style="background: #1877f2;">
+                    <i class="fas fa-flag"></i>
+                    <span>Pages</span>
+                </div>
+                <div class="menu-item see-more">
+                    <i class="fas fa-chevron-down"></i>
+                    <span>See More</span>
+                </div>
+            </div>
+            <div class="sidebar-divider"></div>
+            <div class="sidebar-shortcuts">
+                <h3>Your Shortcuts</h3>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=8" alt="">
+                    <span>Web Development Group</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=9" alt="">
+                    <span>Photography Club</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://i.pravatar.cc/150?img=10" alt="">
+                    <span>Tech Enthusiasts</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="main-feed">
+            <!-- Stories -->
+            <div class="stories-container">
+                <div class="story create-story">
+                    <img src="https://i.pravatar.cc/150?img=12" alt="">
+                    <div class="create-icon">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <span>Create Story</span>
+                </div>
+                <div class="story">
+                    <img src="https://picsum.photos/200/350?random=1" alt="">
+                    <div class="story-user">
+                        <img src="https://i.pravatar.cc/150?img=20" alt="">
+                        <span>Sarah Johnson</span>
+                    </div>
+                </div>
+                <div class="story">
+                    <img src="https://picsum.photos/200/350?random=2" alt="">
+                    <div class="story-user">
+                        <img src="https://i.pravatar.cc/150?img=21" alt="">
+                        <span>Mike Chen</span>
+                    </div>
+                </div>
+                <div class="story">
+                    <img src="https://picsum.photos/200/350?random=3" alt="">
+                    <div class="story-user">
+                        <img src="https://i.pravatar.cc/150?img=22" alt="">
+                        <span>Emily Davis</span>
+                    </div>
+                </div>
+                <div class="story">
+                    <img src="https://picsum.photos/200/350?random=4" alt="">
+                    <div class="story-user">
+                        <img src="https://i.pravatar.cc/150?img=23" alt="">
+                        <span>Alex Thompson</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Create Post -->
+            <div class="create-post">
+                <div class="create-post-top">
+                    <img src="https://i.pravatar.cc/150?img=12" alt="">
+                    <div class="create-post-input">
+                        <input type="text" id="postInput" placeholder="What's on your mind, John?">
+                    </div>
+                </div>
+                <div class="create-post-divider"></div>
+                <div class="create-post-actions">
+                    <div class="action-item" onclick="openCreatePostModal()">
+                        <i class="fas fa-video" style="color: #f02849;"></i>
+                        <span>Live Video</span>
+                    </div>
+                    <div class="action-item" onclick="document.getElementById('imageInput').click()">
+                        <i class="fas fa-images" style="color: #45bd62;"></i>
+                        <span>Photo/Video</span>
+                        <input type="file" id="imageInput" accept="image/*" style="display: none;">
+                    </div>
+                    <div class="action-item">
+                        <i class="fas fa-smile" style="color: #f7b928;"></i>
+                        <span>Feeling/Activity</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Posts Container -->
+            <div id="postsContainer">
+                <!-- Post 1 -->
+                <div class="post" data-post-id="1">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="">
+                        <div class="post-info">
+                            <div class="post-author">Maria Garcia</div>
+                            <div class="post-meta">
+                                <span>2 hours ago</span>
+                                <span>·</span>
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                        </div>
+                        <div class="post-options">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Just finished my first marathon! 🏃‍♂️ It was an incredible experience. Thanks to everyone who supported me throughout this journey. Never give up on your dreams! 💪</p>
+                        <img src="https://picsum.photos/600/400?random=10" alt="" class="post-image">
+                    </div>
+                    <div class="post-stats">
+                        <div class="stat-left">
+                            <div class="like-icon">
+                                <i class="fas fa-thumbs-up"></i>
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <span class="like-count">245</span>
+                        </div>
+                        <div class="stat-right">
+                            <span>32 comments</span>
+                            <span>18 shares</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="action-btn" onclick="toggleLike(this)">
+                            <i class="far fa-thumbs-up"></i>
+                            <span>Like</span>
+                        </div>
+                        <div class="action-btn" onclick="toggleCommentSection(this)">
+                            <i class="far fa-comment-alt"></i>
+                            <span>Comment</span>
+                        </div>
+                        <div class="action-btn" onclick="toggleShare(this)">
+                            <i class="far fa-share-square"></i>
+                            <span>Share</span>
+                        </div>
+                    </div>
+                    <div class="comment-section" style="display: none;">
+                        <div class="comment-input-area">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="">
+                            <div class="comment-input-wrapper">
+                                <input type="text" placeholder="Write a comment..." class="comment-input" onkeypress="handleCommentKeypress(event, this)">
+                                <div class="comment-icons">
+                                    <i class="far fa-smile"></i>
+                                    <i class="fas fa-camera"></i>
+                                    <i class="fas fa-paperclip"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comments-list"></div>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="post" data-post-id="2">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=35" alt="">
+                        <div class="post-info">
+                            <div class="post-author">Tech Daily</div>
+                            <div class="post-meta">
+                                <span>5 hours ago</span>
+                                <span>·</span>
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                        </div>
+                        <div class="post-options">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>🚀 Big news! The new AI model just broke all records in natural language processing. This is a game changer for the industry. What do you think about the future of AI? Let us know in the comments! 👇</p>
+                    </div>
+                    <div class="post-stats">
+                        <div class="stat-left">
+                            <div class="like-icon">
+                                <i class="fas fa-thumbs-up"></i>
+                            </div>
+                            <span class="like-count">892</span>
+                        </div>
+                        <div class="stat-right">
+                            <span>156 comments</span>
+                            <span>45 shares</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="action-btn" onclick="toggleLike(this)">
+                            <i class="far fa-thumbs-up"></i>
+                            <span>Like</span>
+                        </div>
+                        <div class="action-btn" onclick="toggleCommentSection(this)">
+                            <i class="far fa-comment-alt"></i>
+                            <span>Comment</span>
+                        </div>
+                        <div class="action-btn" onclick="toggleShare(this)">
+                            <i class="far fa-share-square"></i>
+                            <span>Share</span>
+                        </div>
+                    </div>
+                    <div class="comment-section" style="display: none;">
+                        <div class="comment-input-area">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="">
+                            <div class="comment-input-wrapper">
+                                <input type="text" placeholder="Write a comment..." class="comment-input" onkeypress="handleCommentKeypress(event, this)">
+                                <div class="comment-icons">
+                                    <i class="far fa-smile"></i>
+                                    <i class="fas fa-camera"></i>
+                                    <i class="fas fa-paperclip"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comments-list"></div>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="post" data-post-id="3">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=40" alt="">
+                        <div class="post-info">
+                            <div class="post-author">David Wilson</div>
+                            <div class="post-meta">
+                                <span>Yesterday</span>
+                                <span>·</span>
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                        </div>
+                        <div class="post-options">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Beautiful sunset from my trip to Bali! 🌅 Truly breathtaking views. If you ever get the chance to visit, definitely add it to your bucket list!</p>
+                        <div class="post-images-grid">
+                            <img src="https://picsum.photos/400/300?random=20" alt="">
+                            <img src="https://picsum.photos/400/300?random=21" alt="">
+                            <img src="https://picsum.photos/400/300?random=22" alt="">
+                            <img src="https://picsum.photos/400/300?random=23" alt="">
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <div class="stat-left">
+                            <div class="like-icon">
+                                <i class="fas fa-thumbs-up"></i>
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <span class="like-count">1.2K</span>
+                        </div>
+                        <div class="stat-right">
+                            <span>89 comments</span>
+                            <span>34 shares</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="action-btn" onclick="toggleLike(this)">
+                            <i class="far fa-thumbs-up"></i>
+                            <span>Like</span>
+                        </div>
+                        <div class="action-btn" onclick="toggleCommentSection(this)">
+                            <i class="far fa-comment-alt"></i>
+                            <span>Comment</span>
+                        </div>
+                        <div class="action-btn" onclick="toggleShare(this)">
+                            <i class="far fa-share-square"></i>
+                            <span>Share</span>
+                        </div>
+                    </div>
+                    <div class="comment-section" style="display: none;">
+                        <div class="comment-input-area">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="">
+                            <div class="comment-input-wrapper">
+                                <input type="text" placeholder="Write a comment..." class="comment-input" onkeypress="handleCommentKeypress(event, this)">
+                                <div class="comment-icons">
+                                    <i class="far fa-smile"></i>
+                                    <i class="fas fa-camera"></i>
+                                    <i class="fas fa-paperclip"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comments-list"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="sponsored">
+                <h3>Sponsored</h3>
+                <div class="sponsored-item">
+                    <img src="https://picsum.photos/100/100?random=30" alt="">
+                    <div class="sponsored-info">
+                        <span class="sponsored-title">Learn Web Development</span>
+                        <span class="sponsored-link">codecademy.com</span>
+                    </div>
+                </div>
+                <div class="sponsored-item">
+                    <img src="https://picsum.photos/100/100?random=31" alt="">
+                    <div class="sponsored-info">
+                        <span class="sponsored-title">Premium Headphones</span>
+                        <span class="sponsored-link">sony.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-divider"></div>
+            <div class="contacts">
+                <div class="contacts-header">
+                    <h3>Contacts</h3>
+                    <div class="contacts-actions">
+                        <i class="fas fa-video"></i>
+                        <i class="fas fa-search"></i>
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                </div>
+                <div class="contact-list">
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=50" alt="">
+                            <div class="online-status"></div>
+                        </div>
+                        <span>Jennifer Lopez</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=51" alt="">
+                            <div class="online-status"></div>
+                        </div>
+                        <span>Robert Brown</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=52" alt="">
+                            <div class="online-status offline"></div>
+                        </div>
+                        <span>Linda Martinez</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=53" alt="">
+                            <div class="online-status"></div>
+                        </div>
+                        <span>James Anderson</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=54" alt="">
+                            <div class="online-status offline"></div>
+                        </div>
+                        <span>Patricia White</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=55" alt="">
+                            <div class="online-status"></div>
+                        </div>
+                        <span>Christopher Lee</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=56" alt="">
+                            <div class="online-status offline"></div>
+                        </div>
+                        <span>Barbara Taylor</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-avatar">
+                            <img src="https://i.pravatar.cc/150?img=57" alt="">
+                            <div class="online-status"></div>
+                        </div>
+                        <span>Daniel Harris</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Create Post Modal -->
+    <div class="modal" id="createPostModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Post</h2>
+                <button class="close-modal" onclick="closeCreatePostModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-user">
+                <img src="https://i.pravatar.cc/150?img=12" alt="">
+                <div class="modal-user-info">
+                    <span class="modal-user-name">John Doe</span>
+                    <select class="privacy-select">
+                        <option value="public"><i class="fas fa-globe"></i> Public</option>
+                        <option value="friends"><i class="fas fa-user-friends"></i> Friends</option>
+                        <option value="private"><i class="fas fa-lock"></i> Only Me</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-input">
+                <textarea id="modalPostText" placeholder="What's on your mind, John?"></textarea>
+            </div>
+            <div class="modal-actions">
+                <div class="modal-add-post">
+                    <span>Add to your post</span>
+                    <div class="modal-icons">
+                        <i class="fas fa-images" style="color: #45bd62;" onclick="document.getElementById('modalImageInput').click()"></i>
+                        <i class="fas fa-user-tag" style="color: #1877f2;"></i>
+                        <i class="fas fa-smile" style="color: #f7b928;"></i>
+                        <i class="fas fa-map-marker-alt" style="color: #f02849;"></i>
+                        <i class="fas fa-video" style="color: #f02849;"></i>
+                        <input type="file" id="modalImageInput" accept="image/*" style="display: none;">
+                    </div>
+                </div>
+                <button class="post-btn" onclick="submitPost()">Post</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Share Modal -->
+    <div class="modal" id="shareModal">
+        <div class="modal-content share-modal-content">
+            <div class="modal-header">
+                <h2>Share Post</h2>
+                <button class="close-modal" onclick="closeShareModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="share-options">
+                <div class="share-option" onclick="confirmShare()">
+                    <i class="fas fa-pencil-alt"></i>
+                    <span>Write a post...</span>
+                </div>
+                <div class="share-option">
+                    <i class="fas fa-user-friends"></i>
+                    <span>Share to a friend's timeline</span>
+                </div>
+                <div class="share-option">
+                    <i class="fas fa-lock"></i>
+                    <span>Share as private (only them)</span>
+                </div>
+                <div class="share-option">
+                    <i class="fas fa-archive"></i>
+                    <span>Share to a group</span>
+                </div>
+                <div class="share-option">
+                    <i class="fas fa-bookmark"></i>
+                    <span>Save to Favorites</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
